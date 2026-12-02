@@ -3,9 +3,14 @@
 A FTK2(For the King 2) mod allowing for the tactical positioning of party members &amp; pets via their portraits before battle.
 
 # Contribution
-Please do log issues with the mod, as well as try to fix it yourself (via github). 
-I will review and push changes if they are verified safe!
+Please do log issues with the mod, as well as try to fix it yourself (via github). <br>
+I will review and push changes if they are verified safe! <br>
 pls never try to push unverified AI content, it won't be seriously reviewed and you'll have degraded my day.
+
+# Function
+<img width="800" height="800" alt="Untitledproject-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/9be180a3-3c21-4ce2-98c4-5a5dbb785d62" /><br>
+Allows tactical positioning of your party members via click-and-drag!<br>
+This feature won't work in places you dont have access to your portraits, such as the dark carnival. I can patch this feature in if it's desired.
 
 # Manual Installation
 Guide to installing the mod!
@@ -18,8 +23,3 @@ Now you can download the mod!<br>
 <img width="1604" height="915" alt="image" src="https://github.com/user-attachments/assets/12321e8c-230d-4518-8c1a-e63931aecd7c" />
 Download the Battle-Tactics.dll from this page in the releases section on the right, and drag that into "~/For The King II/BepInEx/plugins/Battle-Tactics".<br>
 There might not be a plugins folder there, so make one! Then everyone will have to make the next "Battle-Tactics" folder within that.
-
-# Function
-<img width="800" height="800" alt="Untitledproject-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/9be180a3-3c21-4ce2-98c4-5a5dbb785d62" /><br>
-Allows tactical positioning of your party members via click-and-drag!<br>
-This feature won't work in places you dont have access to your portraits, such as the dark carnival. I can patch this feature in if it's desired.
