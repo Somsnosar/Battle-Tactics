@@ -1,8 +1,12 @@
 # Battle-Tactics
 A FTK2(For the King 2) mod allowing for the tactical positioning of party members &amp; pets via their portraits before battle.
 
-# Installation
-Guide to installing the mod! (Hoping to get the game on r2modman but for now, it's this)
+# Contribution
+Please do log issues with the mod, as well as try to fix it yourself (via github). 
+I will review and push changes if they are verified safe!
+
+# Manual Installation
+Guide to installing the mod!
 ## Download [BepInEx](https://github.com/BepInEx/BepInEx/releases)
 <img width="1791" height="916" alt="image" src="https://github.com/user-attachments/assets/3fb53a96-9654-4840-90d0-acc94d4c8bc1" />
 Scroll down to assets, and download the version destined for your device.
