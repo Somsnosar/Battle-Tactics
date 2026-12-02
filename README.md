@@ -1,5 +1,5 @@
 # Battle-Tactics
-<img width="512" height="512" alt="Battle Tactics" src="https://github.com/user-attachments/assets/c91c6370-f784-4a1a-a40e-8025e2c87523" />
+<img width="512" height="512" alt="Battle Tactics" src="https://github.com/user-attachments/assets/c91c6370-f784-4a1a-a40e-8025e2c87523" /><br>
 A FTK2(For the King 2) mod allowing for the tactical positioning of party members &amp; pets via their portraits before battle.
 
 # Contribution
@@ -20,6 +20,6 @@ Download the Battle-Tactics.dll from this page in the releases section on the ri
 There might not be a plugins folder there, so make one! Then everyone will have to make the next "Battle-Tactics" folder within that.
 
 # Function
-<img width="800" height="800" alt="Untitledproject-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/9be180a3-3c21-4ce2-98c4-5a5dbb785d62" />
+<img width="800" height="800" alt="Untitledproject-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/9be180a3-3c21-4ce2-98c4-5a5dbb785d62" /><br>
 Allows tactical positioning of your party members via click-and-drag!<br>
 This feature won't work in places you dont have access to your portraits, such as the dark carnival. I can patch this feature in if it's desired.
