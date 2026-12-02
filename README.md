@@ -4,6 +4,7 @@ A FTK2(For the King 2) mod allowing for the tactical positioning of party member
 # Contribution
 Please do log issues with the mod, as well as try to fix it yourself (via github). 
 I will review and push changes if they are verified safe!
+pls never try to push unverified AI content, it won't be seriously reviewed and you'll have degraded my day.
 
 # Manual Installation
 Guide to installing the mod!
