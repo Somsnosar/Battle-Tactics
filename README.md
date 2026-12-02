@@ -1,4 +1,5 @@
 # Battle-Tactics
+<img width="512" height="512" alt="Battle Tactics" src="https://github.com/user-attachments/assets/c91c6370-f784-4a1a-a40e-8025e2c87523" />
 A FTK2(For the King 2) mod allowing for the tactical positioning of party members &amp; pets via their portraits before battle.
 
 # Contribution
